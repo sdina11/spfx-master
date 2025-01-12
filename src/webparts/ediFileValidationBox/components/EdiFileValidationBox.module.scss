@@ -1,0 +1,172 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.ediFileValidationBox {
+    .container {
+        max-width: 700px;
+        margin: 0px auto;
+        box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 25px 50px 0 rgba(0, 0, 0, 0.1);
+    }
+
+    .row {
+        @include ms-Grid-row;
+        @include ms-fontColor-white;
+        background-color: $ms-color-themeDark;
+        padding: 20px;
+    }
+
+    .column {
+        @include ms-Grid-col;
+        @include ms-lg10;
+        @include ms-xl8;
+        @include ms-xlPush2;
+        @include ms-lgPush1;
+    }
+
+    .title {
+        @include ms-font-xl;
+        @include ms-fontColor-white;
+    }
+
+    .subTitle {
+        @include ms-font-l;
+        @include ms-fontColor-white;
+    }
+
+    .description {
+        @include ms-font-l;
+        @include ms-fontColor-white;
+    }
+
+    .button {
+        // Our button
+        text-decoration: none;
+        height: 32px;
+
+        // Primary Button
+        min-width: 80px;
+        background-color: $ms-color-themePrimary;
+        border-color: $ms-color-themePrimary;
+        color: $ms-color-white;
+
+        // Basic Button
+        outline: transparent;
+        position: relative;
+        font-family: "Segoe UI WestEuropean", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        font-size: $ms-font-size-m;
+        font-weight: $ms-font-weight-regular;
+        border-width: 0;
+        text-align: center;
+        cursor: pointer;
+        display: inline-block;
+        padding: 0 16px;
+
+        .label {
+            font-weight: $ms-font-weight-semibold;
+            font-size: $ms-font-size-m;
+            height: 32px;
+            line-height: 32px;
+            margin: 0 4px;
+            vertical-align: top;
+            display: inline-block;
+        }
+    }
+}
+
+/*Edi File Validation Box CSS*/
+@font-face {
+  font-family: nutinoRegular;
+  src: url(../../../assets/fonts/nunito/Nunito-Regular.ttf);
+}
+@font-face {
+  font-family: nutinoSemibold;
+  src: url(../../../assets/fonts/nunito/Nunito-SemiBold.ttf);
+}
+
+.orangeBox {
+    font-family: nutinoSemibold;
+    font-size: 18px;
+    -webkit-box-shadow: 0 1px 3px 0 #e3dfe3;
+    -moz-box-shadow: 0 1px 3px 0 #e3dfe3;
+    box-shadow: 0 1px 3px 0 #e3dfe3;
+    display: inline-block;
+    width: 99%;
+    border: 1px solid #FF6D0C;
+    color: #FF6D0C;
+    .ediFileIcon {
+        float: left;
+        width: 30px;
+        height: 35px;
+        margin: 20px 17px 20px 17px;
+        background: url(./images/ediFile.svg) no-repeat;
+    }
+    .orangeSeparator {
+        float: left;
+        height: 45px;
+        margin-top: 15px;
+        border: 1px solid #FF6D0C;
+    }
+    .orangeBoxText {
+        padding: 0px 0px 23px 15px;
+        float: left;
+        position: relative;
+        a {
+            position: absolute;
+            cursor: pointer;
+            text-decoration: none;
+            top: 11px;
+            white-space: initial;
+            width: 215px;
+            color: #FF6D0C;
+            &:hover {
+                text-decoration: none;
+                color: #FF6D0C;
+            }
+        }
+    }
+}
+
+.info {
+    margin-top: 30px;
+}
+
+table,
+th,
+td {
+    border: 1px solid black !important;
+    width: 100%;
+}
+
+td {
+    word-wrap: break-word !important;
+}
+
+.error {
+    cursor: pointer;
+}
+
+.file_header {
+    width: 50% !important;
+}
+
+.status_header {
+    width: 20% !important;
+}
+
+.table_info {
+    margin-top: 15px;
+
+}
+
+.buttonclick {
+    cursor: pointer;
+}
+
+// h5 {
+//     font-size: 1rem !important;
+// }
+
+.history_header {
+    margin-bottom: 0px !important;
+    //margin-top: 1rem;
+}

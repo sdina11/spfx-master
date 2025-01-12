@@ -1,0 +1,176 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+@font-face {
+  font-family: nutinoRegular;
+  src: url(../../../assets/fonts/nunito/Nunito-Regular.ttf);
+}
+
+@font-face {
+  font-family: nutinoSemibold;
+  src: url(../../../assets/fonts/nunito/Nunito-SemiBold.ttf);
+}
+@font-face {
+  font-family: nutinoBold;
+  src: url(../../../assets/fonts/nunito/Nunito-Bold.ttf);
+}
+
+.backToDashboard {
+  margin-bottom: 1rem;
+  span{
+    font-size: 14px;
+      font-family: nutinoSemibold;
+      a{
+        color: #5D91C9;
+        text-decoration: underline;
+        cursor: pointer;
+      }
+  }
+}
+
+.notificationHeader {
+  margin-bottom: 1rem;
+  padding-bottom: 0;
+  padding-top: 0.4rem;
+  margin-bottom: 1rem;
+  margin: 0%;
+  color: #0E4270;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+
+  .gridContainer {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-gap: 10px;
+    padding: 10px;
+  }
+
+  button {
+    float: right;
+    margin-left: 0.8rem;
+  }
+}
+
+
+.notification {
+  // width: 250px;
+ 
+  padding: 0.4rem 0.4rem 0rem 0.4rem;
+  // padding: 1rem;
+
+
+  .header {
+    color: #50A0B2;
+    font-size: 14px;
+    text-align: left;
+    margin: 0%;
+  }
+  .mainHeader {
+    color: #0E4270;
+    font-size: 18px;
+    text-align: left;
+    margin: 0%;
+  }
+
+  .expand {
+    line-height: 1.5em;
+    height: 100%;
+    text-overflow: ellipsis;
+    width: 100%;
+    overflow-x: hidden;
+    overflow-y: visible;
+  }
+
+  .collapse {
+    display: block;
+    display: -webkit-box;
+    max-width: 100%;
+    height: 3rem;
+    /* margin: 0 auto; */
+    /* font-size: 14px; */  
+    line-height: 1.5em;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .content {
+    color: #646464;
+    font-size: 16px;
+    text-align: left;
+    margin-top: 0.3rem;
+  }
+
+  .btnRead { 
+    font-size: 11px;
+    padding: 7px 8px;
+    border: 1px solid #d7d9e1;
+    cursor: pointer;
+    border-radius: 4px;
+    text-align: c;
+    background-color: #ECECEC;
+    font-weight: 600;
+    color: #353a50;
+    width: 16%;
+  }
+
+  .btnRead:hover {
+    background-color: rgb(86, 93, 99);
+    color: white;
+  }
+
+  .btnGroup {
+    text-align: left;
+  }
+
+  .gridContainer {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-gap: 10px;
+    padding: 10px;
+  }
+
+  p:hover {
+    background-color: #ddd;
+    color: black;
+  }
+  
+  .previous {
+    background-color: #f1f1f1;
+    color: black;
+  }
+  
+  .next {
+    background-color: #4CAF50;
+    color: white;
+  }
+  
+  .round {
+    border-radius: 50%;
+  }
+}
+
+.btnViewDiv {
+  button {
+    color: #747474;
+    font-size: 14px;
+    padding: 9px 21px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    text-align: center;
+    background-color: #F8F2F2;
+    margin-left: 1rem;
+    font-weight: 600;
+    width: 97%;
+  }
+
+}
+.noNotification {
+  box-shadow: 0 1px 5px 0 rgba(0,0,0,.2), 0 4px 38px 0 rgba(0,0,0,.1);
+  margin-top: 1rem;
+  height: 5rem;
+  h6 {
+    text-align: center;
+    padding-top: 1.3rem;
+  }
+}

@@ -1,0 +1,133 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.sisccQuickDownloads {
+  .container {
+    max-width: 700px;
+    margin: 0px auto;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 25px 50px 0 rgba(0, 0, 0, 0.1);
+  }
+
+  .row {
+    @include ms-Grid-row;
+    @include ms-fontColor-white;
+    background-color: $ms-color-themeDark;
+    padding: 20px;
+  }
+
+  .column {
+    @include ms-Grid-col;
+    @include ms-lg10;
+    @include ms-xl8;
+    @include ms-xlPush2;
+    @include ms-lgPush1;
+  }
+
+  .title {
+    @include ms-font-xl;
+    @include ms-fontColor-white;
+  }
+
+  .subTitle {
+    @include ms-font-l;
+    @include ms-fontColor-white;
+  }
+
+  .description {
+    @include ms-font-l;
+    @include ms-fontColor-white;
+  }
+
+  .button {
+    // Our button
+    text-decoration: none;
+    height: 32px;
+
+    // Primary Button
+    min-width: 80px;
+    background-color: $ms-color-themePrimary;
+    border-color: $ms-color-themePrimary;
+    color: $ms-color-white;
+
+    // Basic Button
+    outline: transparent;
+    position: relative;
+    font-family: "Segoe UI WestEuropean","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-size: $ms-font-size-m;
+    font-weight: $ms-font-weight-regular;
+    border-width: 0;
+    text-align: center;
+    cursor: pointer;
+    display: inline-block;
+    padding: 0 16px;
+
+    .label {
+      font-weight: $ms-font-weight-semibold;
+      font-size: $ms-font-size-m;
+      height: 32px;
+      line-height: 32px;
+      margin: 0 4px;
+      vertical-align: top;
+      display: inline-block;
+    }
+  }
+}
+
+
+@font-face {
+  font-family: nutinoRegular;
+  src: url(../../../assets/fonts/nunito/Nunito-Regular.ttf);
+}
+
+@font-face {
+  font-family: nutinoSemibold;
+  src: url(../../../assets/fonts/nunito/Nunito-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: nutinoBold;
+  src: url(../../../assets/fonts/nunito/Nunito-Bold.ttf);
+}
+
+.downloadSection{
+  width: 100%;
+  border: 0.5px solid #B5B3B3;
+  -webkit-box-shadow: 0 1px 3px 0 #e3dfe3;
+  -moz-box-shadow: 0 1px 3px 0 #e3dfe3;
+  box-shadow: 0 1px 3px 0 #e3dfe3;
+  ul {
+    margin: 0;
+    padding: 0;
+    li{
+      display: inline-block;
+      span:first-child{
+        width: 20px;
+        height: 20px;
+        display: inline-block;
+      }
+      .sectionText{
+        font-size: 16px;
+        font-family: nutinoSemibold;
+        color: #0E4270;
+      }
+      .brochureIcon{
+        background: url(./images/brochure.svg) no-repeat;
+      }
+      .bookletsIcon{
+        background: url(./images/booklets.svg) no-repeat;
+      }
+      .benefitsIcon{
+        background: url(./images/benefits.svg) no-repeat;
+      }
+      .templatesIcon{
+        background: url(./images/templates.svg) no-repeat;
+      }
+      .memosIcon{
+        background: url(./images/memos.svg) no-repeat;
+      }
+      .clientReportIcon{
+        background: url(./images/clientSpecificReport.svg) no-repeat;
+      }
+    }
+  }
+}

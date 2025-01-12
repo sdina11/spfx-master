@@ -1,0 +1,342 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.adminUploadReports {
+    .container {
+        max-width: 700px;
+        margin: 0px auto;
+        box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 25px 50px 0 rgba(0, 0, 0, 0.1);
+    }
+
+    .row {
+        @include ms-Grid-row;
+        @include ms-fontColor-white;
+        background-color: $ms-color-themeDark;
+        padding: 20px;
+    }
+
+    .column {
+        @include ms-Grid-col;
+        @include ms-lg10;
+        @include ms-xl8;
+        @include ms-xlPush2;
+        @include ms-lgPush1;
+    }
+
+    .title {
+        @include ms-font-xl;
+        @include ms-fontColor-white;
+    }
+
+    .subTitle {
+        @include ms-font-l;
+        @include ms-fontColor-white;
+    }
+
+    .description {
+        @include ms-font-l;
+        @include ms-fontColor-white;
+    }
+
+    .button {
+        // Our button
+        text-decoration: none;
+        height: 32px;
+
+        // Primary Button
+        min-width: 80px;
+        background-color: $ms-color-themePrimary;
+        border-color: $ms-color-themePrimary;
+        color: $ms-color-white;
+
+        // Basic Button
+        outline: transparent;
+        position: relative;
+        font-family: "Segoe UI WestEuropean", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        font-size: $ms-font-size-m;
+        font-weight: $ms-font-weight-regular;
+        border-width: 0;
+        text-align: center;
+        cursor: pointer;
+        display: inline-block;
+        padding: 0 16px;
+
+        .label {
+            font-weight: $ms-font-weight-semibold;
+            font-size: $ms-font-size-m;
+            height: 32px;
+            line-height: 32px;
+            margin: 0 4px;
+            vertical-align: top;
+            display: inline-block;
+        }
+    }
+}
+
+
+//upload screen style
+
+// @font-face {
+    //     font-family: nutinoRegular;
+    //     src: url(../../../assets/fonts/nunito/Nunito-Regular.ttf);
+    // }
+
+    // @font-face {
+    //     font-family: nutinoSemibold;
+    //     src: url(../../../assets/fonts/nunito/Nunito-SemiBold.ttf);
+    // }
+
+    // @font-face {
+    //     font-family: nutinoBold;
+    //     src: url(../../../assets/fonts/nunito/Nunito-Bold.ttf);
+    // }
+.adminDataWrapper {
+    .adminReportsPageHeader {
+        margin-bottom: 25px;
+
+        span {
+            display: block;
+            font-size: 20px;
+            font-family: nutinoSemibold;
+            color: #0E4270;
+            line-height: 20px;
+        }
+
+        span.backToDashboardLink {
+            font-size: 14px;
+            font-family: nutinoSemibold;
+
+            a {
+                color: #5D91C9;
+                text-decoration: underline;
+                cursor: pointer;
+            }
+        }
+    }
+
+    .adminFilesData {
+        .fileUploadSection {
+            float: left;
+            border: 1px dotted #0E4270;
+            width: 100%;
+            margin-bottom: 50px;
+
+            .uploadAction {
+                text-align: center;
+                padding: 34px 0px 34px 0px;
+
+                div:first-child {
+                    font-size: 20px;
+                    font-family: nutinoSemibold;
+                    color: #0C0C0C;
+                }
+
+                div.grayTxt {
+                    color: #B5B3B3;
+                    font-size: 16px;
+                    font-family: nutinoRegular;
+                    padding-bottom: 10px;
+                }
+
+                .uploadedFileCount {
+                    font-size: 16px;
+                    font-family: nutinoRegular;
+                    padding-bottom: 10px;
+
+                    .successCount {
+                        color: #A5CE3A;
+                    }
+
+                    .failedCount {
+                        color: #EC9456;
+                    }
+                }
+
+                div.grayTxt:last-child {
+                    font-size: 20px;
+                    font-family: nutinoSemibold;
+                }
+
+                .fileUploadContainer {
+                    margin-bottom: 10px;
+
+                    .fileUpload {
+                        font-size: 20px;
+                        font-family: nutinoBold;
+                        color: #fff;
+                        position: relative;
+                        overflow: hidden;
+                        padding: 1px 17px;
+                        border-radius: 2px;
+                        background: #337AB7;
+
+                        .uploadBtnTxt {
+                            font-size: 20px;
+                            font-family: nutinoBold;
+                            color: #fff;
+                            vertical-align: super;
+                        }
+
+                        .upload {
+                            position: absolute;
+                            top: 0;
+                            right: 0;
+                            margin: 0;
+                            padding: 0;
+                            cursor: pointer;
+                            opacity: 0;
+                            filter: alpha(opacity=0);
+                        }
+                    }
+                }
+            }
+        }
+
+        .uploadedFilesContent {
+            .tableHeading {
+                font-size: 18px;
+                font-family: nutinoBold;
+                color: #5D91C9;
+                margin-bottom: 5px;
+            }
+
+            .adminFileTable {
+                .fileContent {
+                    display: inline-block;
+
+                    .fileIcon {
+                        float: left;
+                        background: url(./images/analytics.svg);
+                        width: 20px;
+                        height: 27px;
+                        background-repeat: no-repeat;
+                        margin-right: 10px;
+                        margin-top: 7px;
+                    }
+
+                    .fileInfoWrapper {
+                        float: left;
+
+                        .fileName {
+                            font-size: 14px;
+                            color: #0C4272;
+                            font-family: nutinoBold;
+                            display: block;
+                        }
+
+                        .fileInfo {
+                            font-size: 12px;
+                            color: #787779;
+                            font-family: nutinoRegular;
+                        }
+                    }
+                }
+
+                tr:nth-child(odd) {
+                    background: #F3F7FC;
+                }
+
+                tr {
+                    border: 1px solid #CCCBCB;
+                    width: 100%;
+                    margin-bottom: 2px;
+                    box-shadow: none;
+                    background: #fff;
+
+                    th {
+                        font-size: 14px;
+                        color: #0C4272;
+                        font-family: nutinoSemibold;
+                        border: none;
+                        padding: 10px 0px 5px 20px;
+                        background: #fff;
+                    }
+
+                    td {
+                        border: none;
+                        padding: 5px 0px 5px 20px;
+
+                        .successIcon {
+                            width: 16px;
+                            height: 16px;
+                            background: url(./images/successIcon.svg);
+                            display: inline-block;
+                            margin-right: 5px;
+                            vertical-align: bottom;
+                        }
+
+                        .failedIcon {
+                            position: relative;
+                            display: inline-block;
+                            margin-right: 5px;
+                            width: 16px;
+                            height: 16px;
+                            color: red;
+                            font-size: 16px;
+                            line-height: 18px;
+
+                            &:after {
+                                content: 'X';
+                                position: absolute;
+                                top: 0;
+                                right: 0;
+                                bottom: 0;
+                                left: 0;
+                            }
+                        }
+
+                        .failedTxt {
+                            color: #FF0000;
+                            font-size: 14px;
+                            font-family: nutinoBold;
+                        }
+                    }
+
+                    td:nth-child(2) {
+                        color: #0C4272;
+                        font-family: nutinoRegular;
+                        font-size: 14px;
+                        padding-top: 15px;
+                    }
+
+                    td:nth-child(3),
+                    td:nth-child(4) {
+                        color: #000000;
+                        font-family: nutinoBold;
+                        font-size: 14px;
+                        padding-top: 15px;
+                    }
+                }
+            }
+
+            .pagination {
+                color: red;
+
+                ul {
+                    li {
+                        border-radius: 3px;
+                        padding: 0px 0px 0px 0px;
+                        border: 1px solid transparent;
+                        margin-right: 5px;
+
+                        a {
+                            border: none;
+                            background: 0 0;
+                            color: #337ab7;
+                            line-height: initial;
+                            margin-left: 0px !important;
+                        }
+
+                        &:hover {
+                            border: 1px solid #557B9D;
+                        }
+                    }
+
+                    li.active {
+                        border: 1px solid #557B9D;
+                    }
+                }
+            }
+        }
+    }
+}

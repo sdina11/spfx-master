@@ -1,0 +1,378 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.adminDashboard {
+    .container {
+        max-width: 700px;
+        margin: 0px auto;
+        box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 25px 50px 0 rgba(0, 0, 0, 0.1);
+    }
+
+    .row {
+        @include ms-Grid-row;
+        @include ms-fontColor-white;
+        background-color: $ms-color-themeDark;
+        padding: 20px;
+    }
+
+    .column {
+        @include ms-Grid-col;
+        @include ms-lg10;
+        @include ms-xl8;
+        @include ms-xlPush2;
+        @include ms-lgPush1;
+    }
+
+    .title {
+        @include ms-font-xl;
+        @include ms-fontColor-white;
+    }
+
+    .subTitle {
+        @include ms-font-l;
+        @include ms-fontColor-white;
+    }
+
+    .description {
+        @include ms-font-l;
+        @include ms-fontColor-white;
+    }
+
+    .button {
+        // Our button
+        text-decoration: none;
+        height: 32px;
+
+        // Primary Button
+        min-width: 80px;
+        background-color: $ms-color-themePrimary;
+        border-color: $ms-color-themePrimary;
+        color: $ms-color-white;
+
+        // Basic Button
+        outline: transparent;
+        position: relative;
+        font-family: "Segoe UI WestEuropean", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        font-size: $ms-font-size-m;
+        font-weight: $ms-font-weight-regular;
+        border-width: 0;
+        text-align: center;
+        cursor: pointer;
+        display: inline-block;
+        padding: 0 16px;
+
+        .label {
+            font-weight: $ms-font-weight-semibold;
+            font-size: $ms-font-size-m;
+            height: 32px;
+            line-height: 32px;
+            margin: 0 4px;
+            vertical-align: top;
+            display: inline-block;
+        }
+    }
+}
+
+@font-face {
+    font-family: nutinoRegular;
+    src: url(../../../assets/fonts/nunito/Nunito-Regular.ttf);
+}
+
+@font-face {
+    font-family: nutinoSemibold;
+    src: url(../../../assets/fonts/nunito/Nunito-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: nutinoBold;
+    src: url(../../../assets/fonts/nunito/Nunito-Bold.ttf);
+}
+
+.dashboardWrapper {
+    display: inline-block;
+    width: 100%;
+    .quickDownloadSection {
+        width: 65%;
+        float: left;
+        .dashboardDownloadData {
+            ul {
+                margin: 0;
+                padding: 0;
+
+                li {
+                    list-style: none;
+
+                    a {
+                        text-decoration: none;
+                        float: left;
+                        margin-right: 15px;
+                        margin-bottom: 15px;
+
+                        .yellowBox {
+                            border: 1px solid #dfefb3;
+
+                            .yellowSection {
+                                background: #e2f6ab;
+                            }
+                        }
+
+                        .blueBox {
+                            border: 1px solid #9AC2CB;
+
+                            .blueSection {
+                                background: #9AC2CB;
+                            }
+                        }
+
+                        .orangeBox {
+                            border: 1px solid #FCBE94;
+
+                            .orangeSection {
+                                background: #FCBE94;
+                            }
+                        }
+
+                        .lightGreenBox {
+                            border: 1px solid #C5E17D;
+
+                            .lightGreenSection {
+                                background: #D3E89D;
+                            }
+                        }
+
+                        .lightBlueBox {
+                            border: 1px solid #BDD3D8;
+
+                            .lightBlueSection {
+                                background: #BDD3D8;
+                            }
+                        }
+
+                        .skyBlueBox {
+                            border: 1px solid #D7F0E9;
+
+                            .skyBlueSection {
+                                background: #D7F0E9;
+                            }
+                        }
+
+                        .lightBrownBox {
+                            border: 1px solid #E1DEBF;
+
+                            .lightBrownSection {
+                                background: #E1DEBF;
+                            }
+                        }
+
+                        .lightPinkBox {
+                            border: 1px solid #E7D5D5;
+
+                            .lightPinkSection {
+                                background: #EED4D4;
+                            }
+                        }
+
+                        &:hover {
+                            text-decoration: none;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .alertsNotificationSection {
+        margin-top: 30px;
+        width: 35%;
+        float: left;
+        .alertsSection {
+            .alertsBoxes {
+                ul {
+                    margin: 0;
+                    padding: 0;
+
+                    li {
+                        list-style: none;
+                        border: .5px solid #c4c4c4;
+                        border-radius: 4px;
+                        -webkit-box-shadow: 0 1px 1px 0 #e3dfe3;
+                        box-shadow: 0 1px 1px 0 #e3dfe3;
+                        padding: 12px 15px 6px;
+                        margin-bottom: 10px;
+
+                        .alertBoxInfo {
+                            span:first-child {
+                                display: inline-block;
+                                width: 31px;
+                                height: 31px;
+                            }
+
+                            .updateAlertImg {
+                                background: url(./images/updateAlert.svg) no-repeat;
+                            }
+
+                            .updateNewsImg {
+                                background: url(./images/updateNews.svg) no-repeat;
+                            }
+
+                            .updateNotificationImg {
+                                background: url(./images/updateNotification.svg) no-repeat;
+                            }
+
+                            .updatePromotionsImg {
+                                background: url(./images/updatePromotions.svg) no-repeat;
+                            }
+
+                            .updateVideosImg {
+                                background: url(./images/updateVideos.svg) no-repeat;
+                            }
+
+                            .alertBoxContent {
+                                color: #646464;
+                                font-size: 14px;
+                                font-family: nutinoBold;
+                                vertical-align: top;
+                                padding-left: 10px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .alertsSection:nth-child(2) {
+            margin-top: 15px;
+
+            ul {
+                li {
+                    padding: 17px 15px 6px;
+                }
+            }
+
+            .sectionHeading {
+                margin-bottom: 10px;
+            }
+        }
+    }
+}
+
+@-moz-document url-prefix() {
+    .alertsSection:nth-child(2) {
+        margin-top: 13px !important;
+
+        ul {
+            li {
+                padding: 15px 15px 6px !important;
+            }
+        }
+    }
+}
+
+//Common CSS
+.dashboardHeadingBox {
+    width: 97%;
+    .pageHeading {
+        margin-bottom: 5px;
+
+        span {
+            color: #0E4270;
+            font-size: 16px;
+            font-family: nutinoSemibold;
+        }
+    }
+}
+
+.sectionHeading {
+    -webkit-box-shadow: 0px 1px 1px 0px #e3dfe3;
+    -moz-box-shadow: 0px 1px 1px 0px #e3dfe3;
+    box-shadow: 0px 1px 1px 0px #e3dfe3;
+    border: .5px solid #b5b3b3;
+    border-radius: 4px;
+    padding: 7px 0px 12px 15px;
+    margin-bottom: 13px;
+
+    span {
+        color: #0E4270;
+        font-size: 16px;
+        font-family: nutinoBold;
+    }
+}
+
+.downloadBox {
+    border-radius: 4px;
+    -webkit-box-shadow: 0px 2px 8px 0px #e3dfe3;
+    -moz-box-shadow: 0px 2px 8px 0px #e3dfe3;
+    box-shadow: 0px 2px 8px 0px #e3dfe3;
+    min-width: 180px;
+
+    .imageSection {
+        height: 133px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 164px;
+
+        a {
+            cursor: pointer;
+        }
+
+        .imgSize {
+            height: 77px;
+            width: 65px;
+            display: inline-block;
+        }
+
+        .reportsImage {
+            background: url(./images/raagReports.svg) no-repeat;
+        }
+
+        .invoicesImage {
+            background: url(./images/invoice.svg) no-repeat;
+        }
+
+        .brochureImage {
+            background: url(./images/brochure.svg) no-repeat;
+        }
+
+        .bookletsImage {
+            background: url(./images/booklets.svg) no-repeat;
+        }
+
+        .benefitsImage {
+            background: url(./images/benefits.svg) no-repeat;
+        }
+
+        .formsImage {
+            background: url(./images/forms.svg) no-repeat;
+        }
+
+        .clientReportsImage {
+            background: url(./images/reports.svg) no-repeat;
+        }
+
+        .memosImage {
+            background: url(./images/memos.svg) no-repeat;
+        }
+    }
+
+    .downloadBoxInfo {
+        background: #F3EEEE;
+        padding: 5px 6px 6px 5px;
+
+        span {
+            display: block;
+        }
+
+        .downloadBoxHeading {
+            color: #646464;
+            font-size: 14px;
+            font-family: nutinoBold;
+        }
+
+        .downloadBoxContent {
+            color: #353A50;
+            font-size: 12px;
+            font-family: nutinoSemibold;
+        }
+    }
+}

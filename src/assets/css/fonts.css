@@ -1,0 +1,14 @@
+@font-face {
+    font-family: nutinoRegular;
+    src: url(../fonts/nunito/Nunito-Regular.ttf);
+}
+
+@font-face {
+    font-family: nutinoSemibold;
+    src: url(../fonts/nunito/Nunito-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: nutinoBold;
+    src: url(../fonts/nunito/Nunito-Bold.ttf);
+}

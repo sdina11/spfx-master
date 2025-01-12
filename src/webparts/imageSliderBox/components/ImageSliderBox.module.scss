@@ -1,0 +1,112 @@
+@font-face {
+  font-family: nutinoRegular;
+  src: url(../../../assets/fonts/nunito/Nunito-Regular.ttf);
+}
+
+
+@font-face {
+  font-family: nutinoSemibold;
+  src: url(../../../assets/fonts/nunito/Nunito-SemiBold.ttf);
+}
+
+.customCarouselControlPrevIcon,
+.customCarouselControlNextIcon {
+  background: #fff !important;
+  width: 30px !important;
+  height: 30px !important;
+  border-radius: 50% !important;
+  border: 1px solid #3a3636 !important;
+  background-size: 16px 20px !important;
+  background-repeat: no-repeat !important;
+  background-position: 6px 4px !important;
+}
+
+.disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed;
+}
+
+.customCarouselControlPrevIcon {
+  background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACSSURBVGhD7c/BDYJgEETh3wo4crYKQwV0QHGeLUYb8GwTwIUEZ2KowVnyvmSSzd5eAwCgoFGbfmddjli1Tbv5UdERsWt37aKVQ0QKRywaEf9GRAoiUhCRgogUp4gYtFlzxEMrGWGd9tQc8tGuWlmOeWnEpCEmFTGpiElFTCpiUhGT6oh5a70flTmmfAQA4Cxa+wLq4Vo4gTItZwAAAABJRU5ErkJggg==') !important;
+}
+
+.customCarouselControlNextIcon {
+  background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACOSURBVGhD7c+xDYNAEETREwGpWyChJWogNk3QAR0huwsKoARkM4uw5BJmT/9Jo9Nt9gsAACZabdYe1y+xRftqby11TKdtGjFuiHFFjCtiXFUb89KIcUGMq+pidi1iVq3RUhq1jxYhzzhk9B8xxSEjIlwQ4YIIF0S4IMIFES6qiAiDdmipI376+wUAIJFSTi1zWi0Dl7FWAAAAAElFTkSuQmCC') !important;
+}
+
+.customCarouselControlPrev:focus,
+.customCarouselControlNext:focus {
+  outline: none;
+}
+
+.customCarouselControlPrev,
+.customCarouselControlNext {
+  background: transparent;
+  border: none;
+  outline: none;
+  opacity: 1;
+  width: 55px !important;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  -ms-flex-align: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: opacity .15s ease;
+}
+
+.customCarouselControlNext {
+  right: 0;
+}
+
+.customCarouselCaption {
+  position: absolute;
+  bottom: 0% !important;
+  color: #fff;
+  left: 0% !important;
+  font-family: nutinoRegular !important;
+  padding-bottom: 0px !important;
+  padding-left: 20px !important;
+  padding-top: 10px !important;
+  text-align: left !important;
+  width: 100% !important;
+  border-top: 1px solid #707070 !important;
+  background: #353a50b8 !important;
+
+  h5,
+  p {
+    font-family: nutinoRegular;
+  }
+}
+
+.customCarouselCaption h3 {
+  font-size: 18px !important;
+  margin-bottom: 0rem !important;
+}
+
+.customCarouselCaption p {
+  font-size: 16px !important;
+}
+
+.customCarousel {
+  min-height: 420px !important;
+  max-height: 420px !important;
+}
+
+.customCarouselInner,
+.customCarouselItem {
+  min-height: 420px !important;
+  max-height: 420px !important;
+  border-radius: 2px !important;
+}
+
+.customCarouselItemImg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}

@@ -1,0 +1,377 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+@font-face {
+  font-family: nutinoRegular;
+  src: url(../../../assets/fonts/nunito/Nunito-Regular.ttf);
+}
+
+@font-face {
+  font-family: nutinoSemibold;
+  src: url(../../../assets/fonts/nunito/Nunito-SemiBold.ttf);
+}
+
+.reportsSlider {
+  float: left;
+  width: 100%;
+  .container {
+    max-width: 700px;
+    margin: 0px auto;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 25px 50px 0 rgba(0, 0, 0, 0.1);
+  }
+
+  .row {
+    @include ms-Grid-row;
+    @include ms-fontColor-white;
+    background-color: $ms-color-themeDark;
+    padding: 20px;
+  }
+
+  .column {
+    @include ms-Grid-col;
+    @include ms-lg10;
+    @include ms-xl8;
+    @include ms-xlPush2;
+    @include ms-lgPush1;
+  }
+
+  .title {
+    @include ms-font-xl;
+    @include ms-fontColor-white;
+  }
+
+  .subTitle {
+    @include ms-font-l;
+    @include ms-fontColor-white;
+  }
+
+  .description {
+    @include ms-font-l;
+    @include ms-fontColor-white;
+  }
+
+  .button {
+    // Our button
+    text-decoration: none;
+    height: 32px;
+
+    // Primary Button
+    min-width: 80px;
+    background-color: $ms-color-themePrimary;
+    border-color: $ms-color-themePrimary;
+    color: $ms-color-white;
+
+    // Basic Button
+    outline: transparent;
+    position: relative;
+    font-family: "Segoe UI WestEuropean","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-size: $ms-font-size-m;
+    font-weight: $ms-font-weight-regular;
+    border-width: 0;
+    text-align: center;
+    cursor: pointer;
+    display: inline-block;
+    padding: 0 16px;
+
+    .label {
+      font-weight: $ms-font-weight-semibold;
+      font-size: $ms-font-size-m;
+      height: 32px;
+      line-height: 32px;
+      margin: 0 4px;
+      vertical-align: top;
+      display: inline-block;
+    }
+  }
+  .notificationSlider {
+    float: left;
+    width: 45%;
+    margin-right: 2%;
+    margin-left: 10px;
+    margin-top: 5px;
+    .notificationHeader {
+      width: 100%;
+      display: inline-block;
+      margin-bottom: 10px;
+      color: #0E4270;
+      -webkit-box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+      -moz-box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+      box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+      .gridContainer {
+        padding: 11px 0px 10px 16px;
+        display: inline-block;
+        width: 100%;
+        .latestNotificationHeading {
+          float: left;
+          span{
+            font-size: 20px;
+            font-family: nutinoRegular;
+          }
+        }
+      }
+      .sliderButtons{
+        float: right;
+        margin-right: 15px;
+        button {
+          float: right;
+          background: transparent;
+          border: 1px solid #E8E9EC;
+          border-radius: 4px;
+          margin-top: 6px;
+          margin-right: 11px;
+        }
+      }
+    }
+    .notificationSlideContent{
+      -webkit-box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+      -moz-box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+      box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+      height: 221px;
+      .notification {
+        .notificationContent{
+          padding: 11px 0px 10px 16px;
+          .notificationDate {
+            color: #50A0B2;
+            font-size: 14px;
+            font-family: nutinoSemibold;
+            padding-bottom: 6px;
+          }
+          .notificationTitle {
+            color: #0E4270;
+            font-size: 18px;
+            font-family: nutinoSemibold;
+            padding-bottom: 10px;
+          }
+          .notificationDesc {
+            color: #646464;
+            font-size: 16px;
+            font-family: nutinoRegular;
+            padding-bottom: 20px;
+          }
+          .notificationSliderBtns{
+            .btnRead {
+              color: #FFFFFF;
+              font-size: 14px;
+              font-family: nutinoSemibold;
+              padding: 10px 22px;
+              border: none;
+              cursor: pointer;
+              border-radius: 4px;
+              text-align: center;
+              background-color: #0E4270;
+              font-weight: bold;
+            }
+          
+            .btnRead:hover {
+              background-color: rgb(86, 93, 99);
+              color: white;
+            }
+          
+            .btnView {
+              color: #0E4270;
+              font-size: 14px;
+              font-family: nutinoSemibold;
+              padding: 9px 21px;
+              border: none;
+              cursor: pointer;
+              border-radius: 4px;
+              text-align: center;
+              background-color: #FFFFFF;
+              border: 1px solid #0E4270;
+              margin-left: 1rem;
+              font-weight: bold;
+            }  
+          }
+        }
+        }
+    }
+    
+      
+  }
+  .downloadSection {
+    margin-top: 5px;
+    border: 1px solid #fff;
+    width: 22%;
+    float: left;
+    ul {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      li {
+        -webkit-box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+        -moz-box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+        box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+        list-style: none;
+        margin-bottom: 10px;
+        padding: 12px 0 10px 18px;
+        width: 93%;
+        margin-left: 1%;
+        color: #0E4270;
+        span.downloadHeading {
+          font-family: nutinoRegular;
+          font-size: 18px;
+          padding-bottom: 5px;
+        }
+        span:first-child {
+          display: inline-block;
+          margin-right: 12px;
+        }
+        .brouchuresIcon {
+          background: url(./images/brochures.svg) no-repeat;
+          width: 22px;
+          height: 22px;
+        }
+        .bookletsIcon {
+          background: url(./images/booklets.svg) no-repeat;
+          width: 22px;
+          height: 25px;
+        }
+        .benefitsIcon {
+          background: url(./images/benefits.svg) no-repeat;
+          width: 22px;
+          height: 22px;
+        }
+        .templatesIcon {
+          background: url(./images/templates.svg) no-repeat;
+          width: 22px;
+          height: 22px;
+        }
+        .downloadItem {
+          font-family: nutinoSemibold;
+          font-size: 16px;
+          vertical-align: super;
+          a {
+            color: #0E4270;
+            text-decoration: none;
+            &:hover {
+              color: #0E4270;
+              text-decoration: none;
+            }
+          }
+        }
+      }
+    }
+  }
+  .reportsSliderSection{
+    margin-top: 5px;
+    border: 1px solid #fff;
+    float: left;
+    width: 24%;
+    position: relative;
+    margin-right: 2%;
+    ul{
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      li.sliderHeading{
+        -webkit-box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+        -moz-box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+        box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+        list-style: none;
+        margin-bottom: 10px;
+        padding: 12px 12px 12px 15px;
+        color: #0E4270;
+        span {
+          font-family: nutinoRegular;
+          font-size: 18px;
+        }
+      }
+      li.sliderWrapper{
+        -webkit-box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+        -moz-box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+        box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.75);
+        list-style: none;
+        margin-bottom: 10px;
+        padding: 12px 0 5px 12px;
+        color: #0E4270;
+        .reportsSliderStyle{
+          .reportContent{
+            display: inline-block;
+            padding: 5px;
+            .fileFormatIcon{
+              float: left;
+              background: url(./images/Group102.svg) no-repeat;
+              width: 33px;
+              height: 43px;
+            }
+            .separator{
+              float: left;
+              width: 0px;
+              height: 50px;
+              border: 1px solid #ded7d7;
+              margin: -4px 10px 0px 10px;
+            }
+          }
+          .reportFileInfo{
+            float: left;
+            .reportsDesc{
+              font-size: 16px;
+              font-family: nutinoSemibold;
+              color: #0E4270;
+            }
+            .reportActions{
+              display: inline-block;
+              margin-top: 5px;
+              .downloadAction{
+                float: left;
+                margin-right: 5px;
+                .downloadIcon{
+                  background: url(./images/Download.png) no-repeat;
+                  width: 17px;
+                  height: 17px;
+                  float: left;
+                  margin-top: 3px;
+                }
+                span{
+                  a{
+                    font-size: 16px;
+                    color: #23C181;
+                    font-family: nutinoSemibold;
+                    text-decoration: none;
+                    cursor: pointer;
+                  }
+                }
+              }
+              .viewReportAction{
+                float: left;
+                .viewReportIcon{
+                  background: url(./images/ViewReport.png) no-repeat;
+                  width: 17px;
+                  height: 17px;
+                  float: left;
+                  margin-top: 3px;
+                }
+                span{
+                  a{
+                    color: #7CB6F5;
+                    font-size: 16px;
+                    font-family: nutinoSemibold;
+                    text-decoration: none;
+                  }
+                }
+              }
+            }
+          }
+          button{
+            position: absolute;
+            top: 15px;
+            font-size: 15px;
+            border: 1px solid #E8E9EC;
+            padding: 0px 4px;
+            color: #808495;
+            width: 22px;
+            height: 22px;
+            background: transparent;
+            border-radius: 4px;
+          }
+          button[aria-label=next] {
+            right: 10px;
+          }
+          button[aria-label=previous]{
+              right: 35px;
+          }
+        }
+      }
+    }
+  }
+}

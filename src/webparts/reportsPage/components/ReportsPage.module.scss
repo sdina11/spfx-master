@@ -1,0 +1,479 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.reportsPage {
+  .container {
+    max-width: 700px;
+    margin: 0px auto;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 25px 50px 0 rgba(0, 0, 0, 0.1);
+  }
+
+  .row {
+    @include ms-Grid-row;
+    @include ms-fontColor-white;
+    background-color: $ms-color-themeDark;
+    padding: 20px;
+  }
+
+  .column {
+    @include ms-Grid-col;
+    @include ms-lg10;
+    @include ms-xl8;
+    @include ms-xlPush2;
+    @include ms-lgPush1;
+  }
+
+  .title {
+    @include ms-font-xl;
+    @include ms-fontColor-white;
+  }
+
+  .subTitle {
+    @include ms-font-l;
+    @include ms-fontColor-white;
+  }
+
+  .description {
+    @include ms-font-l;
+    @include ms-fontColor-white;
+  }
+
+  .button {
+    // Our button
+    text-decoration: none;
+    height: 32px;
+
+    // Primary Button
+    min-width: 80px;
+    background-color: $ms-color-themePrimary;
+    border-color: $ms-color-themePrimary;
+    color: $ms-color-white;
+
+    // Basic Button
+    outline: transparent;
+    position: relative;
+    font-family: "Segoe UI WestEuropean","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-size: $ms-font-size-m;
+    font-weight: $ms-font-weight-regular;
+    border-width: 0;
+    text-align: center;
+    cursor: pointer;
+    display: inline-block;
+    padding: 0 16px;
+
+    .label {
+      font-weight: $ms-font-weight-semibold;
+      font-size: $ms-font-size-m;
+      height: 32px;
+      line-height: 32px;
+      margin: 0 4px;
+      vertical-align: top;
+      display: inline-block;
+    }
+  }
+}
+
+// care mgmt first screen style
+@font-face {
+  font-family: nutinoRegular;
+  src: url(../../../assets/fonts/nunito/Nunito-Regular.ttf);
+}
+
+@font-face {
+  font-family: nutinoSemibold;
+  src: url(../../../assets/fonts/nunito/Nunito-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: nutinoBold;
+  src: url(../../../assets/fonts/nunito/Nunito-Bold.ttf);
+}
+
+.reportsPageData{
+  .reportsPageHeader{
+    margin-bottom: 20px;
+    span{
+      display: block;
+      font-size:20px;
+      font-family: nutinoSemibold;
+      color: #0E4270;
+    }
+    span.backToDashboardLink{
+      font-size: 14px;
+      font-family: nutinoSemibold;
+      a{
+        color: #5D91C9;
+        text-decoration: underline;
+        cursor: pointer;
+      }
+    }
+  }
+  .reportsPageDataWrapper{
+    
+    .bluecaseMgmtHeaderBorder{
+      border: 5px solid #CBE4FF;
+    }
+    .dataWrapper {
+      border-radius: 4px 0 4px 0;
+      border: 1px solid #B5B3B3;
+      -webkit-box-shadow: 0 1px 3px 0 #e3dfe3;
+      -moz-box-shadow: 0 1px 3px 0 #e3dfe3;
+      box-shadow: 0 1px 3px 0 #e3dfe3;
+      display: inline-block;
+      width: 100%;
+      background: #fff;
+    }
+    .menuLeftWrapper{
+      float: left;
+      background: #E6E6E6;
+      width: 11%;
+      ul {
+        padding: 0;
+        width: 100%;
+        li {
+          &:first-child {
+            padding: 7px 20px 6px;
+            background: #fff;
+          }
+          list-style: none;
+          font-family: nutinoSemibold;
+          font-size: 12px;
+          color: #43425D;
+          text-align: center;
+          cursor: pointer;
+          border-right: 1px solid #d5d5d5 !important;
+          padding: 10px 0px 0px 0px;
+          width: 84px;
+          height: 70px;
+          &:hover {
+            background: #fff;
+            border-bottom: none;
+          } 
+          &.tab1{
+            background: #fff;
+          }
+          div:first-child {
+            margin: 0 auto;
+            cursor: pointer;
+            width: 21px;
+            height: 28px;
+          }
+          .raagReportIcon {
+            background: url(./images/updatedIcon/raagReports.svg) no-repeat;
+            &:hover {
+              background: url(./images/updatedIcon/raagReportsHover.svg) no-repeat;
+            }
+          }
+          &.current .raagReportIcon {
+            background: url(./images/updatedIcon/raagReportsHover.svg) no-repeat;
+          }
+          .invoicesIcon {
+            background: url(./images/updatedIcon/invoices.svg) no-repeat;
+            &:hover {
+              background: url(./images/updatedIcon/invoicesHover.svg) no-repeat;
+            }
+          }
+          &.current .invoicesIcon {
+            background: url(./images/updatedIcon/invoicesHover.svg) no-repeat;
+          }
+          .resourcesIcon {
+            background: url(./images/updatedIcon/resources.svg) no-repeat;
+            &:hover {
+              background: url(./images/updatedIcon/resourcesHover.svg) no-repeat;
+            }
+          }
+          &.current .resourcesIcon {
+            background: url(./images/updatedIcon/resourcesHover.svg) no-repeat;
+          }
+          .reportsIcon {
+            background: url(./images/updatedIcon/reports.svg) no-repeat;
+            &:hover {
+              background: url(./images/updatedIcon/reports.svg) no-repeat;
+            }
+          }
+          .benefitsIcon{
+            &:hover {
+              background: url(./images/updatedIcon/benefitDouments.svg) no-repeat;
+            }
+            background: url(./images/updatedIcon/benefitDouments.svg) no-repeat;
+          }
+          .templatesIcon {
+            &:hover {
+              background: url(./images/updatedIcon/templates.svg) no-repeat;
+            }
+            background: url(./images/updatedIcon/templates.svg) no-repeat;
+          }
+          .healthMemosIcon {
+            &:hover {
+              background: url(./images/updatedIcon/healthMemos.svg) no-repeat;
+            }
+            background: url(./images/updatedIcon/healthMemos.svg) no-repeat;
+          }
+          .healthManualIcon{
+            &:hover {
+              background: url(./images/updatedIcon/benefitsManual.svg) no-repeat;
+            }
+            background: url(./images/updatedIcon/benefitsManual.svg) no-repeat;
+          }
+          .tabName {
+            margin-top: 5px;
+            line-height: initial;
+          }
+        }
+      } 
+    }
+    .current {
+      background: #fff;
+      border-bottom: none;
+    } 
+    .contentWrapper {
+      margin-top: 15px;
+      float: left;
+      width: 89%;
+      .tab1Content{
+        display: block;
+      }
+      .tab2Content{
+        display: none;
+      }
+      .tab3Content{
+        display: none;
+      }
+      .contentHeader {
+        border-bottom: 1px solid #43425D;
+        padding-bottom: 18px;
+        padding-left: 30px;
+        padding-right: 20px;
+        display: inline-block;
+        width: 100%;
+        .contentHeading {
+          color: #729B07;
+          font-size: 24px;
+          font-family: nutinoRegular;
+          float: left;
+        }
+      }
+      .searchDropDown {
+        width: 140px;
+        height: 32px;
+        border-radius: 4px;
+        overflow: hidden;
+        background: url(./images/dropDownArrow.svg) no-repeat;
+        background-position: 116px 15px;
+        padding: 0px;
+        -webkit-box-shadow: 0 1px 3px 0 #e3dfe3;
+        -moz-box-shadow: 0 1px 3px 0 #e3dfe3;
+        box-shadow: 0 1px 3px 0 #e3dfe3;
+        margin-top: 5px;
+        float: right;
+        select {
+          width: 100%;
+          border-radius: 4px;
+          background: transparent;
+          font-size: 12px;
+          height: 34px;
+          color: #0E4270;
+          -webkit-appearance: none;
+          -moz-appearance: none;
+          -ms-appearance: none;
+          text-indent: 1px;
+          text-overflow: '';
+          padding-left: 10px;
+          cursor: pointer;
+          font-family: nutinoRegular;
+          border: 1px solid #D7DAE2;
+          &::-ms-expand {
+            display: none;
+          }
+        }
+      }
+      .contentInfo {
+        margin-top: 10px;
+        padding-left: 30px;
+        float: left;
+        width: 100%;
+        ul {
+          margin: 0;
+          padding: 0;
+          float: left;
+          width: 100%;
+          li {
+            list-style: none;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #E9DCDC;
+            padding-top: 15px;
+            width: 100%;
+            display: inline-block;
+            .reportDataInfo {
+              .reportMonthName {
+              width: 50px;
+              height: 50px;
+              line-height: 41px;
+              text-align: center;
+              float: left;
+              color: #0E4270;
+              &.yellowBg {
+                background: #D2E69C;
+              }
+              &.orangeBg {
+                background: #F19456;
+              }
+              &.blueBg {
+                background: #7CB6F5;
+              }
+              &.darkBlueBg {
+                background: #88A2B9;
+              }
+              span {
+                display: inline-block;
+                vertical-align: middle;
+                line-height: normal;
+                font-size: 16px;
+                color: #0E4270;
+                font-family: nutinoSemibold;
+              }
+            }
+            .reportDesc{
+              float: left;
+              padding: 10px 0px 0px 15px;
+              .reportFileName {
+                display: block;
+                color: #43425D;
+                font-size: 16px;
+                font-family: nutinoSemibold;
+                line-height: 12px;
+              }
+              .reportFileActions {
+                margin-top: 3px;
+                vertical-align: top;
+                a {
+                  font-size: 14px;
+                  font-family: nutinoSemibold;
+                  color: #23C181;
+                  vertical-align: baseline;
+                }
+                .downloadIcon {
+                  background: url(./images/Download.svg) no-repeat;
+                  width: 20px;
+                  height: 20px;
+                  display: inline-block;
+                  background-position: 5px 5px;
+                }
+                span:nth-child(1) {
+                  color: #7CB6F5;
+                  font-size: 14px;
+                  font-family: nutinoSemibold;
+                  vertical-align: text-bottom;
+                }
+                .monthSeparator {
+                  border: 1px solid #353A50;
+                  display: inline-block;
+                  margin: 0px 5px 0px 10px;
+                  padding: 12px 0px 0px 0px;
+                }
+                .fileDownloadAction {
+                  vertical-align: text-bottom;
+                }
+              }
+            }
+            .brochurePdfIcon {
+              background: url(./images/pdf.svg) no-repeat;
+              float: left;
+              width: 50px;
+              height: 60px;
+            }
+          }
+          &:last-child {
+            border-bottom: none;
+          }
+          }
+        }
+        .brochuresData {
+          ul {
+            li {
+              float: left;
+              margin-right: 6%;
+              border-bottom: none;
+            }
+          }
+        }
+        .brochuresInfo {
+          font-family: nutinoSemibold;
+          .brouchuresImg {
+            margin-bottom: 10px;
+          }
+          .brochuresName {
+            span{
+            font-size: 16px;
+            color: #43425D;
+            }
+          } 
+          .brochuresDate {
+            span {
+            font-size: 14px;
+            color: #7CB6F5;
+            }
+          }
+          .brochuresDownload {
+            .downloadAction {
+              .downloadIcon {
+                background: url(./images/Download.svg) no-repeat;
+                display: inline-block;
+                width: 12px;
+                height: 12px;
+              }
+              span {
+                color: #23C181;
+                cursor: pointer;
+              }
+            }
+          }
+        }
+        .searchReportsBox {
+          float: right;
+          margin-top: 10px;
+          margin-right: 15px;
+          .search {
+            display: flex;
+          }
+          .searchTerm {
+            width: 90%;
+            border: 1px solid #0E4270;
+            border-right: none;
+            padding: 5px;
+            height: 29px;
+            border-radius: 4px 0px 0px 4px;
+            outline: none;
+            color: #0E4270;
+            font-size: 12px;
+            &:focus {
+              color: #0E4270;
+            }
+          }
+          .searchButton {
+            width: 30px;
+            height: 29px;
+            border: 1px solid #0E4270;
+            background: #0E4270;
+            text-align: center;
+            color: #fff;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            font-size: 20px;
+            background-image: url(./images/searchIcon.svg);
+            background-repeat: no-repeat;
+            background-position: 5px 5px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 1245px) {
+  .contentWrapper {
+      width: 90%;
+      max-width: 90%;
+  }
+}
+

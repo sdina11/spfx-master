@@ -1,0 +1,166 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.latestInvoicesBox {
+  .container {
+    max-width: 700px;
+    margin: 0px auto;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 25px 50px 0 rgba(0, 0, 0, 0.1);
+  }
+
+  .row {
+    @include ms-Grid-row;
+    @include ms-fontColor-white;
+    background-color: $ms-color-themeDark;
+    padding: 20px;
+  }
+
+  .column {
+    @include ms-Grid-col;
+    @include ms-lg10;
+    @include ms-xl8;
+    @include ms-xlPush2;
+    @include ms-lgPush1;
+  }
+
+  .title {
+    @include ms-font-xl;
+    @include ms-fontColor-white;
+  }
+
+  .subTitle {
+    @include ms-font-l;
+    @include ms-fontColor-white;
+  }
+
+  .description {
+    @include ms-font-l;
+    @include ms-fontColor-white;
+  }
+
+  .button {
+    // Our button
+    text-decoration: none;
+    height: 32px;
+
+    // Primary Button
+    min-width: 80px;
+    background-color: $ms-color-themePrimary;
+    border-color: $ms-color-themePrimary;
+    color: $ms-color-white;
+
+    // Basic Button
+    outline: transparent;
+    position: relative;
+    font-family: "Segoe UI WestEuropean","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-size: $ms-font-size-m;
+    font-weight: $ms-font-weight-regular;
+    border-width: 0;
+    text-align: center;
+    cursor: pointer;
+    display: inline-block;
+    padding: 0 16px;
+
+    .label {
+      font-weight: $ms-font-weight-semibold;
+      font-size: $ms-font-size-m;
+      height: 32px;
+      line-height: 32px;
+      margin: 0 4px;
+      vertical-align: top;
+      display: inline-block;
+    }
+  }
+}
+
+//latest Invoices Box CSS
+
+@font-face {
+  font-family: nutinoRegular;
+  src: url(../../../assets/fonts/nunito/Nunito-Regular.ttf);
+}
+
+
+@font-face {
+  font-family: nutinoSemibold;
+  src: url(../../../assets/fonts/nunito/Nunito-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: nutinoBold;
+  src: url(../../../assets/fonts/nunito/Nunito-Bold.ttf);
+}
+
+.latestInvoicesBox {
+  background: #50A0B2;
+  border: 1px solid #397A88;
+  padding: 2px 8px;
+  color: #fff;
+  font-family: nutinoRegular;
+  .boxHeading {
+    border-bottom: 1px solid #fff;
+    padding-bottom: 4px;
+    span {
+      font-size: 18px;
+    }
+  }
+  .boxContent {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    span {
+      font-size: 14px;
+    }
+  }
+  .boxOptions {
+    display: inline-block;
+    width: 100%;
+    padding: 10px 0 6px;
+    .downloadbtn {
+      float: left;
+      button {
+        box-shadow: none;
+        background: #fff;
+        padding: 3px 8px;
+        border-radius: 3px;
+        font-family: 'nutinoBold';
+        font-size: 12px;
+        border: 1px solid #3C8D9F;
+        color: #3C8D9F;
+        -webkit-box-shadow: 0 1px 3px 0 #e3dfe3;
+        -moz-box-shadow: 0 1px 3px 0 #e3dfe3;
+        box-shadow: 0 1px 3px 0 #e3dfe3;
+        line-height: 17px;
+      }
+      .downloadImg {
+        margin-right: 5px;
+        margin-top: 1px;
+        float: left;
+        background: url(./images/invoiceDownload.svg) no-repeat;
+        width: 13px;
+        height: 16px;
+      }
+      a {
+        color: #3C8D9F;
+        text-decoration: none;
+        &:hover{
+          color: #3C8D9F;
+          text-decoration: none;
+        }
+      }
+    }
+    .viewAllLink {
+      float: right;
+      font-family: nutinoSemibold;
+      font-size: 12px;
+      margin-top: 5px;
+      a {
+        text-decoration: underline;
+        cursor: pointer;
+        color: #fff;
+        &:hover, &:focus {
+          text-decoration: none;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,606 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.caseMgmtPage {
+  .container {
+    max-width: 700px;
+    margin: 0px auto;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 25px 50px 0 rgba(0, 0, 0, 0.1);
+  }
+
+  .row {
+    @include ms-Grid-row;
+    @include ms-fontColor-white;
+    background-color: $ms-color-themeDark;
+    padding: 20px;
+  }
+
+  .column {
+    @include ms-Grid-col;
+    @include ms-lg10;
+    @include ms-xl8;
+    @include ms-xlPush2;
+    @include ms-lgPush1;
+  }
+
+  .title {
+    @include ms-font-xl;
+    @include ms-fontColor-white;
+  }
+
+  .subTitle {
+    @include ms-font-l;
+    @include ms-fontColor-white;
+  }
+
+  .description {
+    @include ms-font-l;
+    @include ms-fontColor-white;
+  }
+
+  .button {
+    // Our button
+    text-decoration: none;
+    height: 32px;
+
+    // Primary Button
+    min-width: 80px;
+    background-color: $ms-color-themePrimary;
+    border-color: $ms-color-themePrimary;
+    color: $ms-color-white;
+
+    // Basic Button
+    outline: transparent;
+    position: relative;
+    font-family: "Segoe UI WestEuropean","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-size: $ms-font-size-m;
+    font-weight: $ms-font-weight-regular;
+    border-width: 0;
+    text-align: center;
+    cursor: pointer;
+    display: inline-block;
+    padding: 0 16px;
+
+    .label {
+      font-weight: $ms-font-weight-semibold;
+      font-size: $ms-font-size-m;
+      height: 32px;
+      line-height: 32px;
+      margin: 0 4px;
+      vertical-align: top;
+      display: inline-block;
+    }
+  }
+}
+
+
+// care mgmt first screen style
+@font-face {
+  font-family: nutinoRegular;
+  src: url(../../../assets/fonts/nunito/Nunito-Regular.ttf);
+}
+
+@font-face {
+  font-family: nutinoSemibold;
+  src: url(../../../assets/fonts/nunito/Nunito-SemiBold.ttf);
+}
+@font-face {
+  font-family: nutinoBold;
+  src: url(../../../assets/fonts/nunito/Nunito-Bold.ttf);
+}
+.caseMgmtData{
+  .caseMgmtHeader{
+    margin-bottom: 20px;
+    span{
+      display: block;
+      font-size:20px;
+      font-family: nutinoSemibold;
+      color: #0E4270;
+    }
+    span.backToDashboardLink{
+      font-size: 14px;
+      font-family: nutinoSemibold;
+      a{
+        color: #5D91C9;
+        text-decoration: underline;
+        cursor: pointer;
+      }
+    }
+  }
+  .caseMgmtDataWrapper{
+    .bluecaseMgmtHeaderBorder{
+      border: 5px solid #CBE4FF;
+    }
+    .caseMgmtdataContainer{
+      .caseMgmtDataControlsAndButton{
+        -webkit-box-shadow: 0 1px 3px 0 #e3dfe3;
+        -moz-box-shadow: 0 1px 3px 0 #e3dfe3;
+        box-shadow: 0 1px 3px 0 #e3dfe3;
+        display: inline-block;
+        border: 1px solid #B5B3B3;
+        border-radius: 2px;
+        width: 100%;
+        padding: 15px 10px 15px 10px;
+        .caseMgmtDataControls{
+          float: left;
+          width: 80%;
+          .searchOption{
+            float: left;
+            width: 25%;
+            .searchCaseMgmtID{
+              display: flex;
+              .searchTerm{
+                width: 77%;
+                border: 1px solid #7CB6F5;
+                border-right: none;
+                padding: 5px;
+                height: 29px;
+                border-radius: 4px 0 0 4px;
+                outline: 0;
+                color: #646464;
+                font-size: 12px;
+                font-style: italic;
+                &:focus{
+                  color: #646464;
+                  }
+              }
+              .searchButton{
+                width: 30px;
+                height: 29px;
+                border: 1px solid #7CB6F5;
+                background: #7CB6F5;
+                text-align: center;
+                color: #fff;
+                border-radius: 0 4px 4px 0;
+                cursor: pointer;
+                font-size: 20px;
+                background-image: url(./images/searchIcon.svg);
+                background-repeat: no-repeat;
+                background-position: 5px 5px;
+              }
+            }
+          }
+          .sortDataDropdown{
+            width: 21%;
+            border-radius: 4px;
+            overflow: hidden;
+            background: url(./images/filter.svg) 96% / 8% no-repeat;
+            background: url(./images/dropDownArrow.svg) no-repeat;
+            background-position: 95% 58%;
+            padding: 0;
+            -webkit-box-shadow: 0 1px 3px 0 #e3dfe3;
+            box-shadow: 0 1px 3px 0 #e3dfe3;
+            float: left;
+            margin-right: 10px;
+            select{
+              width: 100%;
+              border-radius: 4px;
+              background: transparent;
+              font-size: 12px;
+              padding: 4px;
+              color: #0E4270;
+              -webkit-appearance: none;
+              -moz-appearance: none;
+              -ms-appearance: none;
+              text-indent: 1px;
+              text-overflow: '';
+              padding-left: 10px;
+              cursor: pointer;
+              font-family: nutinoRegular;
+              border: 1px solid #D7DAE2;
+            }
+            select::-ms-expand {
+              display: none;
+          }
+          }
+          .filterDataDropdown{
+            float: left;
+            width: 11%;
+            border-radius: 4px;
+            margin-right: 10px;
+            background: url(./images/dropDownArrow.svg) no-repeat;
+            background-position: 91% 58%;
+            padding: 0px;
+            -webkit-box-shadow: 0 1px 3px 0 #e3dfe3;
+            -moz-box-shadow: 0 1px 3px 0 #e3dfe3;
+            box-shadow: 0 1px 3px 0 #e3dfe3;
+            position: relative;
+            .multiselect{
+              .checkboxes{
+                display: none;
+                position: absolute;
+                top: 29px;
+                left: 0px;
+                background: #fff;
+                -webkit-box-shadow: 0 1px 3px 0 #e3dfe3;
+                -moz-box-shadow: 0 1px 3px 0 #e3dfe3;
+                box-shadow: 0 1px 3px 0 #e3dfe3;
+                border-radius: 4px;
+              }
+              label{
+                display: block;
+                padding: 0px 5px 0px 8px;
+                font-family: nutinoRegular;
+                font-size: 14px;
+                color: #0E4270;
+                input[type=checkbox]{
+                  margin-right: 5px;
+                  cursor: pointer;
+                }
+              }
+              label:first-child{
+                padding: 10px 10px 5px 10px;
+              }
+            }
+            select{
+              width: 100%;
+              border-radius: 4px;
+              background: transparent;
+              font-size: 12px;
+              padding: 4px;
+              color: #0E4270;
+              -webkit-appearance: none;
+              -moz-appearance: none;
+              -ms-appearance: none;
+              text-indent: 1px;
+              text-overflow: '';
+              padding-left: 10px;
+              cursor: pointer;
+              font-family: nutinoRegular;
+              border: 1px solid #D7DAE2;
+              .newFilterTxt{
+                display: none !important;
+              }
+              @media screen and (min-width:0\0) {
+                //For IE only
+                .newFilterTxt{
+                  display: block !important;
+                }
+              }
+            }
+            select::-ms-expand {
+              display: none;
+            } 
+            
+          }
+          .paginationDropdown{
+            width: 10%;
+            float: left;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-right: 10px;
+            background: url(./images/dropDownArrow.svg) no-repeat;
+            background-position: 89% 58%;
+            padding: 0px;
+            -webkit-box-shadow: 0 1px 3px 0 #e3dfe3;
+            -moz-box-shadow: 0 1px 3px 0 #e3dfe3;
+            box-shadow: 0 1px 3px 0 #e3dfe3;
+            select{
+              width: 100%;
+              border-radius: 4px;
+              background: transparent;
+              font-size: 12px;
+              padding: 4px;
+              color: #0E4270;
+              -webkit-appearance: none;
+              -moz-appearance: none;
+              -ms-appearance: none;
+              text-indent: 1px;
+              text-overflow: '';
+              padding-left: 10px;
+              cursor: pointer;
+              font-family: nutinoRegular;
+              border: 1px solid #D7DAE2;
+            }
+            select::-ms-expand {
+              display: none;
+          }
+          }
+        }
+        .raiseRequestBtnWrapper{
+          float: right;
+          background: #5d91c9;
+          padding: 4px;
+          border-radius: 4px;
+          .raiseRequestBtn{
+            background: #5d91c9;
+            color: #fff;
+            font-size: 14px;
+            font-family: nutinoSemibold;
+            border: none;
+            line-height: initial;
+            cursor: pointer;
+          }
+        }
+      }
+      .caseMgmtData{
+        margin-top: 10px;
+        ul{
+          margin: 0;
+          padding: 0;
+          li{
+            -webkit-box-shadow: 0 1px 3px 0 #e3dfe3;
+            -moz-box-shadow: 0 1px 3px 0 #e3dfe3;
+            box-shadow: 0 1px 3px 0 #e3dfe3;
+            border: 1px solid #B5B3B3;
+            border-radius: 4px;
+            list-style: none;
+            margin-bottom: 10px;
+            .caseMgmtTableData{
+              width: 100%;
+              float: left;
+              background: #fff;
+              margin-bottom: 10px;
+              .requestIdWarpper{
+                span{
+                  display: block;
+                }
+                float: left;
+                font-family: nutinoSemibold;
+                font-size: 14px;
+                border-right: 1px solid #B5B3B3;
+                padding: 10px 10px 22px 0;
+                width: 12%;
+                .requestId{
+                  color: #0E4270;
+                  padding-left: 10px;
+                }
+                .caseMgmtTableGreenBox{
+                  color: #fff;
+                  background: #97C421;
+                  border-radius: 0px 2px 2px 0px;
+                  padding-left: 10px;
+                  padding-bottom: 3px;
+                  margin-top: 5px;
+                  max-width: 110px;
+                }
+                .caseMgmtTableOrangeBox{
+                  color: #fff;
+                  background: #FEA86E;
+                  border-radius: 0px 2px 2px 0px;
+                  padding-left: 10px;
+                  padding-bottom: 3px;
+                  margin-top: 5px;
+                  max-width: 110px;
+                }
+
+                .caseMgmtTableBlueBox{
+                  color: #fff;
+                  background: #5D91C9;
+                  border-radius: 0px 2px 2px 0px;
+                  padding-left: 10px;
+                  padding-bottom: 3px;
+                  margin-top: 5px;
+                  max-width: 110px;
+                }
+                .caseMgmtTableRedBox{
+                  color: #fff;
+                  background: #FF3F0D;
+                  border-radius: 0px 2px 2px 0px;
+                  padding-left: 10px;
+                  padding-bottom: 3px;
+                  margin-top: 5px;
+                  max-width: 110px;
+                }
+              }
+              .caseMgmtTableDataInfo{
+                float: left;
+                border-right: 1px solid #B5B3B3;
+                padding: 5px 5px 30px;
+                width: 15%;
+                span{
+                  display: block;
+                }
+                .caseMgmtTableDataHeading{
+                  font-size: 16px;
+                  color:#747474;
+                  font-family: nutinoRegular;
+                }
+                .caseMgmtTableDataValue{
+                  font-size: 16px;
+                  color: #353A50;
+                  font-family: nutinoBold;
+                }
+
+              }
+              .caseMgmtTableDataActionOptions{
+                float: right;
+                padding: 5px 5px 10px 5px;
+                .caseMgmtTableDataDate{
+                  color: #747474;
+                  font-size: 12px;
+                  font-family: nutinoRegular;
+                  margin-bottom: 10px;
+                }
+                .caseMgmtTableActionIcons{
+                  float: right;
+                  cursor: pointer;
+                  .viewTableData{
+                    background: url(./images/focus.svg) no-repeat;
+                    background-position: 0px 0px;
+                    width: 22px;
+                    display: inline-block;
+                    height: 26px;
+                  }
+                  .editTableData{
+                    background: url(./images/edit.svg) no-repeat;
+                    background-position: 5px 0px;
+                    width: 30px;
+                    display: inline-block;
+                    height: 26px;
+                  }
+                  .hideTableData{
+                    background: url(./images/edit.svg) no-repeat;
+                    background-position: 5px 0px;
+                    width: 30px;
+                    display: none;
+                    height: 26px;
+                  }
+                  .deleteTableData{
+                    background: url(./images/delete.svg) no-repeat;
+                    background-position: 5px 0px;
+                    width: 30px;
+                    display: inline-block;
+                    height: 26px;
+                  }
+                  .editDisbaled{
+                    background: url(./images/editDisabled.svg) no-repeat;
+                    background-position: 5px 0px;
+                    width: 30px;
+                    display: inline-block;
+                    height: 26px;
+                    cursor: not-allowed;
+                  }
+                  .deleteDisbaled{
+                    background: url(./images/deleteDisabled.svg) no-repeat;
+                    background-position: 5px 0px;
+                    width: 30px;
+                    display: inline-block;
+                    height: 26px;
+                    cursor: not-allowed;
+                  }
+                }
+              }
+            }
+            .commentsSection{
+              background: #F3F1F1;
+              padding-left: 10px;
+              .commentsHeading{
+                font-size: 14px;
+                color: #7CB6F5;
+                font-family: nutinoSemibold;
+              }
+              .commentsDesc{
+                .blueCommentIcon{
+                  background: url(./images/user.svg) no-repeat;
+                  display: inline-block;
+                  background-position: 0 0;
+                  width: 18px;
+                  height: 16px;
+                }
+                .orangeCommentIcon{
+                  background: url(./images/user.svg) no-repeat;
+                  display: inline-block;
+                  background-position: 0 0;
+                  width: 18px;
+                  height: 16px;
+                  color: #FF836A;
+                }
+                .commentsTxt{
+                  color: #646464;
+                  font-family: nutinoRegular;
+                  font-size: 12px;
+                  vertical-align: super;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    .raiseReqControl{
+      display: none;
+      padding: 15px;
+      .raiseReqControlHeader{
+        color: #0e4270;
+        font-size: 28px;
+        font-family: nutinoBold;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #C4C4C4;
+      }
+      .raiseReqFormControlsWrapper{
+        margin-top: 20px;
+        width: 100%;
+        .raiseReqestFormControlSection{
+          label{
+            color: #0E4270 !important;
+            font-size: 16px;
+            font-family: nutinoSemibold;
+          }
+          input::placeholder{
+            color: #97C421;
+            font-size: 14px;
+            font-family: 'nutionoBold';
+          }
+          .raiseReqestFormControlPart1{
+            border-right: 1px solid #C4C4C4; 
+          }
+        }
+        .raiseReqActionButtons{
+          .cancelBtn{
+            margin-right: 10px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.raiseControlSelectDropdown{
+  width: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+    background: url(./images/dropDownArrow.svg) no-repeat;
+    background-position: 94% 55%;
+    padding: 0;
+    float: left;
+    min-height: 38px;
+    margin-right: 10px;
+  select{
+    width: 100%;
+    border-radius: 4px;
+    background: transparent;
+    font-size: 16px;
+    padding: 4px;
+    color: #0E4270;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    -ms-appearance: none;
+    text-indent: 1px;
+    text-overflow: '';
+    padding-left: 10px;
+    cursor: pointer;
+    font-family: nutinoRegular;
+    border: 1px solid #D7DAE2;
+  }
+  select::-ms-expand {
+    display: none;
+}
+}
+.formGroupLabel{
+    border-radius: 4px;
+    color: #0e4270!important;
+    font-size: 16px;
+    font-family: nutinoSemibold;
+}
+.attachedFilesWrapper{
+  margin-top: 10px;
+  border: 1px solid #B5B3B3;
+  border-radius: 4px;
+  ul{
+    min-height: 100px;
+    margin: 0;
+    padding: 0;
+    li{
+      padding: 5px;
+      list-style: none;
+    }
+  }
+}
+.fileUpload {
+  position: relative;
+  overflow: hidden;
+  padding: 2px 11px !important;
+}
+.fileUpload input.upload {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 0;
+  padding: 0;
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0;
+  filter: alpha(opacity=0);
+}
+

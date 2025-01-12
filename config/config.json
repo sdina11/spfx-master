@@ -1,0 +1,162 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "case-mgmt-box-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/caseMgmtBox/CaseMgmtBoxWebPart.js",
+          "manifest": "./src/webparts/caseMgmtBox/CaseMgmtBoxWebPart.manifest.json"
+        }
+      ]
+    },
+    "edi-file-validation-box-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/ediFileValidationBox/EdiFileValidationBoxWebPart.js",
+          "manifest": "./src/webparts/ediFileValidationBox/EdiFileValidationBoxWebPart.manifest.json"
+        }
+      ]
+    },
+    "latest-invoices-box-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/latestInvoicesBox/LatestInvoicesBoxWebPart.js",
+          "manifest": "./src/webparts/latestInvoicesBox/LatestInvoicesBoxWebPart.manifest.json"
+        }
+      ]
+    },
+    "latest-raag-reports-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/latestRaagReports/LatestRaagReportsWebPart.js",
+          "manifest": "./src/webparts/latestRaagReports/LatestRaagReportsWebPart.manifest.json"
+        }
+      ]
+    },
+    "view-subscription-box-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/viewSubscriptionBox/ViewSubscriptionBoxWebPart.js",
+          "manifest": "./src/webparts/viewSubscriptionBox/ViewSubscriptionBoxWebPart.manifest.json"
+        }
+      ]
+    },
+    "case-mgmt-page-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/caseMgmtPage/CaseMgmtPageWebPart.js",
+          "manifest": "./src/webparts/caseMgmtPage/CaseMgmtPageWebPart.manifest.json"
+        }
+      ]
+    },
+    "image-slider-box-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/imageSliderBox/ImageSliderBoxWebPart.js",
+          "manifest": "./src/webparts/imageSliderBox/ImageSliderBoxWebPart.manifest.json"
+        }
+      ]
+    },
+    "reports-page-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/reportsPage/ReportsPageWebPart.js",
+          "manifest": "./src/webparts/reportsPage/ReportsPageWebPart.manifest.json"
+        }
+      ]
+    },
+    "view-all-notification-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/viewAllNotification/ViewAllNotificationWebPart.js",
+          "manifest": "./src/webparts/viewAllNotification/ViewAllNotificationWebPart.manifest.json"
+        }
+      ]
+    },
+    "test-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/test/TestWebPart.js",
+          "manifest": "./src/webparts/test/TestWebPart.manifest.json"
+        }
+      ]
+    },
+    "alerts-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/alerts/AlertsWebPart.js",
+          "manifest": "./src/webparts/alerts/AlertsWebPart.manifest.json"
+        }
+      ]
+    },
+    "notification-box-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/notificationBox/NotificationBoxWebPart.js",
+          "manifest": "./src/webparts/notificationBox/NotificationBoxWebPart.manifest.json"
+        }
+      ]
+    },
+    "header-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/header/HeaderWebPart.js",
+          "manifest": "./src/webparts/header/HeaderWebPart.manifest.json"
+        }
+      ]
+    },
+    "footer-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/footer/FooterWebPart.js",
+          "manifest": "./src/webparts/footer/FooterWebPart.manifest.json"
+        }
+      ]
+    },
+    "admin-upload-reports-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/adminUploadReports/AdminUploadReportsWebPart.js",
+          "manifest": "./src/webparts/adminUploadReports/AdminUploadReportsWebPart.manifest.json"
+        }
+      ]
+    },
+    "admin-dashboard-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/adminDashboard/AdminDashboardWebPart.js",
+          "manifest": "./src/webparts/adminDashboard/AdminDashboardWebPart.manifest.json"
+        }
+      ]
+    },
+    "siscc-view-all-artifacts-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/sisccViewAllArtifacts/SisccViewAllArtifactsWebPart.js",
+          "manifest": "./src/webparts/sisccViewAllArtifacts/SisccViewAllArtifactsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "CaseMgmtBoxWebPartStrings": "lib/webparts/caseMgmtBox/loc/{locale}.js",
+    "EdiFileValidationBoxWebPartStrings": "lib/webparts/ediFileValidationBox/loc/{locale}.js",
+    "LatestInvoicesBoxWebPartStrings": "lib/webparts/latestInvoicesBox/loc/{locale}.js",
+    "LatestRaagReportsWebPartStrings": "lib/webparts/latestRaagReports/loc/{locale}.js",
+    "ViewSubscriptionBoxWebPartStrings": "lib/webparts/viewSubscriptionBox/loc/{locale}.js",
+    "CaseMgmtPageWebPartStrings": "lib/webparts/caseMgmtPage/loc/{locale}.js",
+    "ImageSliderBoxWebPartStrings": "lib/webparts/imageSliderBox/loc/{locale}.js",
+    "ReportsPageWebPartStrings": "lib/webparts/reportsPage/loc/{locale}.js",
+    "ViewAllNotificationWebPartStrings": "lib/webparts/viewAllNotification/loc/{locale}.js",
+    "TestWebPartStrings": "lib/webparts/test/loc/{locale}.js",
+    "AlertsWebPartStrings": "lib/webparts/alerts/loc/{locale}.js",
+    "NotificationBoxWebPartStrings": "lib/webparts/notificationBox/loc/{locale}.js",
+    "HeaderWebPartStrings": "lib/webparts/header/loc/{locale}.js",
+    "FooterWebPartStrings": "lib/webparts/footer/loc/{locale}.js",
+    "AdminUploadReportsWebPartStrings": "lib/webparts/adminUploadReports/loc/{locale}.js",
+    "AdminDashboardWebPartStrings": "lib/webparts/adminDashboard/loc/{locale}.js",
+    "SisccViewAllArtifactsWebPartStrings": "lib/webparts/sisccViewAllArtifacts/loc/{locale}.js"
+  }
+}
